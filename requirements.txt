@@ -1,0 +1,25 @@
+# Core LangChain (pinned together to avoid conflicts)
+langchain==0.3.25
+langchain-core==0.3.59
+langchain-community==0.3.23
+langchain-text-splitters==0.3.8
+
+# LLM Integrations
+langchain-groq==0.2.5
+langchain-openai==0.3.16
+langchain-pinecone==0.2.8
+
+# Vector DB & Embeddings
+sentence-transformers==3.4.1
+faiss-cpu==1.9.0
+pinecone-client==5.0.1
+
+# Document Processing
+pypdf==5.6.1
+
+# Web Framework
+flask==3.1.1
+
+# Utilities
+python-dotenv==1.1.0
+-e .
