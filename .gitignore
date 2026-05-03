@@ -1,0 +1,18 @@
+# Env files
+.env
+
+# Conda env
+genai_env_v1/
+
+# Installer files
+Miniconda3-latest-MacOSX-arm64.sh
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
